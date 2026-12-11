@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Riko — Business Data at your Fingertips</title>
+<link rel="stylesheet" href="shared.css">
+<script src="event-details.js"></script>
+<style>
+  :root { --navy: #0b2a5b; --navy2: #123d7a; --sky: #7dd3fc; }
+  .page { background: var(--navy); color: #fff; }
+  .hero { position: relative; height: 132mm; background:
+      radial-gradient(70% 70% at 22% 55%, rgba(125,211,252,.35) 0%, rgba(125,211,252,0) 70%),
+      linear-gradient(160deg, #e0f2fe 0%, #bae6fd 55%, #93c5fd 100%); overflow: hidden; }
+  .hero .phone { position: absolute; left: 20mm; top: 12mm; width: 68mm; height: 134mm; color: #0f172a; }
+  .hero .chat { font-size: 2.7mm; gap: 2.6mm; }
+  .msg.q { background: #2563eb; }
+  .bubble { position: absolute; background: #fff; color: #0f172a; border-radius: 3mm; padding: 2.4mm 3.4mm; font-size: 2.9mm; font-weight: 600; box-shadow: 0 2mm 6mm rgba(11,42,91,.2); }
+  .bubble::before { content: "“"; color: #2563eb; font-weight: 800; margin-right: .6mm; }
+  .panel { position: absolute; right: 12mm; top: 0; width: 90mm; height: 118mm; background: rgba(11,42,91,.93); border-radius: 0 0 6mm 6mm; padding: 15mm 9mm 0; text-align: center; }
+  .panel .logo { font-size: 9mm; }
+  .panel .logo .mark { background: #fff; color: var(--navy); }
+  .panel h1 { font-size: 10.6mm; line-height: 1.15; font-weight: 700; margin-top: 10mm; letter-spacing: -.3px; }
+  .panel p { font-size: 3.8mm; line-height: 1.5; margin-top: 5mm; color: #dbeafe; }
+  .band { background: #2f6db5; text-align: center; font-size: 8mm; font-weight: 600; padding: 4.5mm 0; letter-spacing: -.2px; }
+  .checks { display: grid; grid-template-columns: 1fr 1fr; gap: 7.5mm 8mm; padding: 9mm 12mm 0; }
+  .c { display: flex; gap: 3.2mm; }
+  .c svg { flex: none; width: 7.2mm; height: 7.2mm; color: #fff; margin-top: .4mm; }
+  .c h3 { color: var(--sky); font-size: 5mm; font-weight: 500; line-height: 1.25; }
+  .c p { font-size: 4.3mm; line-height: 1.35; margin-top: .4mm; }
+  .more { text-align: center; font-size: 4.9mm; font-weight: 500; margin-top: 8.5mm; }
+  .rule { margin: 4mm 12mm 0; border-top: .6mm solid #fff; }
+  .footer { margin-top: auto; }
+</style></head>
+<body><div class="page">
+  <section class="hero">
+    <div class="phone"><div class="screen">
+      <div class="bar"><div class="logo"><span class="mark" style="background:#0b2a5b;color:#fff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span>riko</div><span class="status">● Synced</span></div>
+      <div class="chat">
+        <div class="msg q">How much will I collect this week?</div>
+        <div class="msg a">Expected collections this week: <b>₹6,75,000</b> from 9 parties.<span class="tag">Biggest: Sharma Traders, ₹2,10,000 due Thu</span></div>
+        <div class="msg q">Show my top 3 expenses this month</div>
+        <div class="msg a">
+          <div class="row"><span>Salaries</span><b>₹4,20,000</b></div>
+          <div class="row"><span>Rent</span><b>₹1,50,000</b></div>
+          <div class="row"><span>Freight</span><b>₹88,400</b></div>
+        </div>
+        <div class="msg q">Which items haven't sold in 90 days?</div>
+        <div class="msg a">14 items with no sales in 90 days, worth <b>₹3,12,600</b> in stock.</div>
+      </div>
+      <div class="composer">Ask Riko anything…</div>
+    </div></div>
+
+    <div class="panel">
+      <div class="logo"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 11h.01M12 11h.01M15 11h.01"/></svg></span><span style="text-align:left">riko<small>AI co-pilot for Tally</small></span></div>
+      <h1>Business Data at your Fingertips</h1>
+      <p>Your Tally books, answered in plain English, from anywhere, on your phone.</p>
+    </div>
+  </section>
+
+  <div class="band">Run Your Business from Anywhere with Riko</div>
+
+  <section class="checks">
+    <div class="c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.1V12a9 9 0 1 1-5.3-8.2"/><path d="m21 4.5-9 9-3-3"/></svg>
+      <div><h3>Cash &amp; Bank</h3><p>Live balances across all your bank accounts</p></div></div>
+    <div class="c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.1V12a9 9 0 1 1-5.3-8.2"/><path d="m21 4.5-9 9-3-3"/></svg>
+      <div><h3>Upcoming Collections</h3><p>Know who pays you this week &amp; follow up</p></div></div>
+    <div class="c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.1V12a9 9 0 1 1-5.3-8.2"/><path d="m21 4.5-9 9-3-3"/></svg>
+      <div><h3>GST Summary</h3><p>Output, input &amp; net GST from your books</p></div></div>
+    <div class="c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.1V12a9 9 0 1 1-5.3-8.2"/><path d="m21 4.5-9 9-3-3"/></svg>
+      <div><h3>Top Expenses</h3><p>See where your money goes &amp; cut costs</p></div></div>
+    <div class="c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.1V12a9 9 0 1 1-5.3-8.2"/><path d="m21 4.5-9 9-3-3"/></svg>
+      <div><h3>Inactive Stock</h3><p>Find slow-moving items &amp; reduce dead stock</p></div></div>
+    <div class="c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.1V12a9 9 0 1 1-5.3-8.2"/><path d="m21 4.5-9 9-3-3"/></svg>
+      <div><h3>Multiple Companies</h3><p>Switch between all your Tally companies</p></div></div>
+  </section>
+
+  <p class="more">and more features that will grow your business</p>
+  <div class="rule"></div>
+
+  <footer class="footer">
+    <div class="txt">
+      <span class="demo">Contact us for a free demo</span>
+      <span class="ev" data-f="eventLine"></span>
+      <span class="line"><span data-f="contactName"></span><span data-f="phone"></span><span data-f="email"></span><span data-f="website"></span></span>
+    </div>
+    <div class="qrwrap"><div class="qr">QR</div><span data-f="qrLabel"></span></div>
+  </footer>
+</div></body></html>

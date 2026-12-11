@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Riko — Key Features</title>
+<link rel="stylesheet" href="shared.css">
+<script src="event-details.js"></script>
+<style>
+  :root { --o: #ea580c; --o2: #f97316; --cream: #fff7e6; }
+  .page { background: var(--cream); }
+  .hero { position: relative; height: 122mm; background: radial-gradient(120% 90% at 100% 0%, #fdba74 0%, #f97316 45%, #ea580c 100%); color: #fff; padding: 11mm 13mm 0; }
+  .hero .logo { font-size: 9mm; }
+  .hero .logo .mark { background: #fff; color: var(--o); }
+  .hero .phone { position: absolute; left: 17mm; top: 30mm; width: 49mm; height: 86mm; transform: rotate(-6deg); color: #0f172a; z-index: 2; }
+  .msg.q { background: var(--o); }
+  .card2 { position: absolute; left: 57mm; top: 50mm; width: 50mm; background: #fff; color: #0f172a; border-radius: 4mm; padding: 3.5mm; box-shadow: 0 4mm 10mm rgba(124,45,18,.3); font-size: 2.5mm; z-index: 1; }
+  .card2 h4 { font-size: 2.6mm; color: #64748b; font-weight: 600; }
+  .card2 .big { font-size: 5.6mm; font-weight: 800; margin: .5mm 0 2mm; }
+  .card2 .bars { display: flex; align-items: flex-end; gap: 1.4mm; height: 16mm; }
+  .card2 .bars i { flex: 1; background: #fed7aa; border-radius: .8mm .8mm 0 0; }
+  .card2 .bars i.on { background: var(--o2); }
+  .card2 .m { display: flex; justify-content: space-between; color: #94a3b8; font-size: 1.9mm; margin-top: 1mm; }
+  .head { position: absolute; right: 12mm; top: 26mm; width: 80mm; text-align: left; }
+  .head .k { font-size: 5.4mm; font-weight: 700; line-height: 1.2; }
+  .head .big { font-size: 17mm; line-height: .95; font-weight: 800; color: #fef3c7; letter-spacing: -1px; margin-top: 1.5mm; text-transform: uppercase; }
+  .tagline { margin-top: 5mm; display: inline-block; background: #fff; color: #c2410c; font-weight: 700; font-size: 3.4mm; line-height: 1.35; padding: 2.2mm 3.6mm; border-radius: 3mm; }
+
+  .kf { padding: 8mm 13mm 0; text-align: center; }
+  .kf h2 { display: flex; align-items: center; gap: 6mm; font-size: 10.5mm; font-weight: 800; color: var(--o); letter-spacing: -.4px; }
+  .kf h2::before, .kf h2::after { content: ""; flex: 1; border-top: .5mm solid #fdba74; }
+  .kf .sub { font-size: 3.8mm; color: #1e293b; margin-top: 1mm; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm 9mm; padding: 7mm 13mm 0; }
+  .f { display: flex; gap: 3.6mm; }
+  .f .ic { flex: none; width: 12mm; height: 12mm; border-radius: 50%; border: .5mm solid var(--o); display: grid; place-items: center; color: #7c2d12; background: #fff; }
+  .f .ic svg { width: 6.2mm; height: 6.2mm; }
+  .f h3 { font-size: 4.4mm; color: var(--o); font-weight: 700; line-height: 1.25; margin-top: .6mm; }
+  .f p { font-size: 3.4mm; line-height: 1.45; margin-top: .8mm; color: #1e293b; }
+  .ctaband { margin-top: auto; position: relative; height: 30mm; }
+  .ctaband::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 13mm; background: #a7f3d0; }
+  .ctaband .cta { position: absolute; left: 50%; top: 4mm; transform: translateX(-50%); background: #2563eb; z-index: 1; white-space: nowrap; }
+  .footer { margin-top: 0; }
+</style></head>
+<body><div class="page">
+  <section class="hero">
+    <div class="logo"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 11h.01M12 11h.01M15 11h.01"/></svg></span><span>riko<small>AI co-pilot for Tally</small></span></div>
+
+    <div class="card2">
+      <h4>Sales · Apr – Nov</h4>
+      <div class="big">₹1.24 Cr</div>
+      <div class="bars"><i style="height:40%"></i><i style="height:55%"></i><i style="height:48%"></i><i style="height:66%"></i><i style="height:60%"></i><i style="height:78%"></i><i style="height:72%"></i><i class="on" style="height:95%"></i></div>
+      <div class="m"><span>Apr</span><span>Nov</span></div>
+    </div>
+    <div class="phone"><div class="screen">
+      <div class="bar"><div class="logo"><span class="mark" style="background:#ea580c;color:#fff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span>riko</div></div>
+      <div class="chat">
+        <div class="msg q">Net profit this year?</div>
+        <div class="msg a">
+          <div class="row"><span>Sales</span><b>₹1.24 Cr</b></div>
+          <div class="row"><span>Gross profit</span><b>₹31.6 L</b></div>
+          <div class="row"><span>Net profit</span><b>₹14.2 L</b></div>
+          <span class="tag">FY 2026-27 · Apr to Nov</span>
+        </div>
+        <div class="msg q">GST payable this month?</div>
+        <div class="msg a">Net GST payable: <b>₹2,18,450</b></div>
+      </div>
+    </div></div>
+
+    <div class="head">
+      <div class="k">Your Tally. Now it</div>
+      <div class="big">Talks<br>Back</div>
+      <div class="k" style="margin-top:3mm;font-weight:500;font-size:4mm;line-height:1.4">Ask any question about your business and get the answer in seconds.</div>
+      <div class="tagline">Your AI co-pilot for Tally, on your phone</div>
+    </div>
+  </section>
+
+  <section class="kf">
+    <h2>Key Features</h2>
+    <p class="sub">Everything in your Tally books, one question away.</p>
+  </section>
+
+  <section class="grid">
+    <div class="f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M6 16v-4M10 16V8M14 16v-6M18 16V5"/></svg></div>
+      <div><h3>Instant Financials</h3><p>P&amp;L, balance sheet, trial balance and key ratios, on demand.</p></div></div>
+    <div class="f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14a6.5 6.5 0 0 1 3 6"/></svg></div>
+      <div><h3>Receivables &amp; Payables</h3><p>Party-wise outstanding, ageing and upcoming collections, so you get paid faster.</p></div></div>
+    <div class="f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
+      <div><h3>Sales Insights</h3><p>Monthly sales trends and your top customers. Spot what's growing and what's slipping.</p></div></div>
+    <div class="f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2.5l2.2 11h11l2-8H6.5"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg></div>
+      <div><h3>Purchases &amp; Suppliers</h3><p>Purchases by supplier and purchase GST, all in one view.</p></div></div>
+    <div class="f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 21 7v10l-9 4.5L3 17V7z"/><path d="M3 7l9 4.5L21 7M12 11.5v10"/></svg></div>
+      <div><h3>Inventory Control</h3><p>Stock summary, godown-wise stock and item movement. Keep stock levels right.</p></div></div>
+    <div class="f"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20.5 20.5-5.4-5.4M8 10.5h5M10.5 8v5"/></svg></div>
+      <div><h3>Ledger &amp; Voucher Lookup</h3><p>Pull any ledger statement, day book or voucher with a single question.</p></div></div>
+  </section>
+
+  <div class="ctaband"><span class="cta">Book a Free Demo</span></div>
+
+  <footer class="footer">
+    <div class="txt">
+      <span class="demo">Contact us for a free demo</span>
+      <span class="ev" data-f="eventLine"></span>
+      <span class="line"><span data-f="contactName"></span><span data-f="phone"></span><span data-f="email"></span><span data-f="website"></span></span>
+    </div>
+    <div class="qrwrap"><div class="qr">QR</div><span data-f="qrLabel"></span></div>
+  </footer>
+</div></body></html>
